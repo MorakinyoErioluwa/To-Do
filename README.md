@@ -4,11 +4,11 @@ A clean and responsive To-Do application built with HTML, Tailwind CSS, and Java
 
 ## 🚀 Live Demo
 
-🔗 [Live Demo](PASTE_YOUR_NETLIFY_LINK_HERE)
+🔗 [Live Demo](https://to-do-virid-omega.vercel.app/)
 
 ## 📂 GitHub Repository
 
-🔗 [GitHub Repository](PASTE_YOUR_GITHUB_REPO_LINK_HERE)
+🔗 [GitHub Repository](https://github.com/MorakinyoErioluwa/To-Do.git)
 
 ## 📸 Screenshot
 
@@ -70,5 +70,5 @@ Building this project helped me understand:
 
 **Morakinyo Deborah**
 
-- GitHub: YOUR GITHUB
-- LinkedIn: YOUR LINKEDIN
+- GitHub: https://https://github.com/MorakinyoErioluwa
+- LinkedIn: https://linkeldn.com/morakinyodeborah
