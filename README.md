@@ -4,7 +4,7 @@ A clean and responsive To-Do application built with HTML, Tailwind CSS, and Java
 
 ## 🚀 Live Demo
 
-🔗 [Live Demo](https://to-do-virid-omega.vercel.app/)
+🔗 [Live Demo](https://to-do-virid-omega.vercel.app//)
 
 ## 📂 GitHub Repository
 
@@ -12,7 +12,11 @@ A clean and responsive To-Do application built with HTML, Tailwind CSS, and Java
 
 ## 📸 Screenshot
 
-(Add a screenshot here after deploying.)
+### Desktop View
+![Desktop View](./Screenshots/Desktop-To-Do.png)
+
+### Mobile View
+![Mobile View](./Screenshots/Mobile-To%20do.png)
 
 ---
 
@@ -54,15 +58,6 @@ Building this project helped me understand:
 - Debugging JavaScript errors
 - Organizing cleaner code
 
----
-
-## Future Improvements
-
-- Dark mode
-- Due dates
-- Drag and drop tasks
-- Categories or tags
-- Backend integration and user authentication
 
 ---
 
@@ -70,5 +65,5 @@ Building this project helped me understand:
 
 **Morakinyo Deborah**
 
-- GitHub: https://https://github.com/MorakinyoErioluwa
-- LinkedIn: https://linkeldn.com/morakinyodeborah
+- GitHub: https://github.com/MorakinyoErioluwa
+- LinkedIn: https://linkedin.com/in/morakinyodeborah
